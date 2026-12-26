@@ -1,4 +1,4 @@
-# Prof CAR Launcher
+# CAR Launcher
 
 Автомобільний HOME Launcher для Android 8.1 (API 27) і новіших. Пакет: com.car.launcher.
 
